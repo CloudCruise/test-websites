@@ -1,0 +1,90 @@
+#############################
+# Node / Package Managers   #
+#############################
+node_modules/
+.pnpm-store/
+.pnp/
+.pnp.cjs
+
+#############################
+# Logs                      #
+#############################
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+report.[0-9]*.[0-9]*
+report-*.json
+
+#############################
+# OS                        #
+#############################
+.DS_Store
+Thumbs.db
+
+#############################
+# Environment               #
+#############################
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+#############################
+# Next.js                   #
+#############################
+.next/
+.next/cache/
+out/
+.vercel/
+
+#############################
+# Build outputs             #
+#############################
+dist/
+build/
+storybook-static/
+
+#############################
+# Testing / Coverage        #
+#############################
+coverage/
+.nyc_output/
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+test-results/
+
+#############################
+# TypeScript                #
+#############################
+*.tsbuildinfo
+
+#############################
+# Tooling caches            #
+#############################
+.turbo/
+.eslintcache
+.stylelintcache
+.cache/
+.parcel-cache/
+
+#############################
+# IDE / Editor              #
+#############################
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.history/
+
+#############################
+# Packages                  #
+#############################
+*.tgz
+
+
